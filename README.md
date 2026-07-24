@@ -91,13 +91,23 @@ defence. Workaholic by nature: once I start something, I don't stop until it shi
 
 <div align="center">
 
-<!-- <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahay-aaditya-raj&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=BF40BF&text_color=BAFFC9&icon_color=BF40BF&border_color=BF40BF" alt="GitHub Stats"/> -->
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=sahay-aaditya-raj&hide_border=true&background=0D1117&stroke=BF40BF&ring=BF40BF&fire=BF40BF&currStreakLabel=BF40BF&sideLabels=BAFFC9&currStreakNum=BAFFC9&sideNums=BAFFC9&dates=0A7A34" alt="GitHub Streak"/>
+<!-- <img height="165"
+src="https://github-readme-stats.vercel.app/api?username=sahay-aaditya-raj&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=BF40BF&text_color=E6EDF3&icon_color=D896FF&border_color=BF40BF"
+alt="GitHub Stats"/> -->
 
-<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahay-aaditya-raj&layout=compact&hide_border=true&bg_color=0D1117&title_color=BF40BF&text_color=BAFFC9&langs_count=8" alt="Top Languages" width="45%"/> -->
+<img height="165"
+src="https://github-readme-streak-stats.herokuapp.com/?user=sahay-aaditya-raj&hide_border=true&background=0D1117&stroke=BF40BF&ring=BF40BF&fire=BF40BF&currStreakLabel=D896FF&sideLabels=E6EDF3&currStreakNum=F4B8FF&sideNums=F4B8FF&dates=8B949E"
+alt="GitHub Streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sahay-aaditya-raj&bg_color=0D1117&color=BF40BF&line=BF40BF&point=BAFFC9&hide_border=true" alt="Activity Graph" width="90%"/>
+<!-- <img
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahay-aaditya-raj&layout=compact&hide_border=true&bg_color=0D1117&title_color=BF40BF&text_color=E6EDF3&langs_count=8"
+alt="Top Languages"
+width="45%"/> -->
 
+<img
+src="https://github-readme-activity-graph.vercel.app/graph?username=sahay-aaditya-raj&bg_color=0D1117&color=D896FF&line=BF40BF&point=F4B8FF&hide_border=true"
+alt="Activity Graph"
+width="90%"/>
 </div>
 
 <br/>
@@ -179,6 +189,7 @@ defence. Workaholic by nature: once I start something, I don't stop until it shi
 $ echo "thanks for stopping by — now go build something."
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1500&color=0A7A34&center=true&vCenter=true&width=500&lines=connection+closed.;process+exited+with+code+0." alt="footer"/>
-
+<img
+src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1500&color=BF40BF&center=true&vCenter=true&width=500&lines=connection+closed.;process+exited+with+code+0."
+alt="footer"/>
 </div>
