@@ -7,11 +7,10 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=900&color=00FF6A&center=true&vCenter=true&width=780&lines=sudo+access+granted+...;Software+Engineer+%7C+SOC+%2F+Security;Building+scalable+systems+that+don't+stop;IoT+%7C+Backend+%7C+Machine+Learning+%7C+Cyber+Defence" alt="Typing SVG" />
 
 <br/>
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00ff6a?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0d0d0d)](https://sahay-aaditya-raj.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-00ff6a?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=0d0d0d)](https://linkedin.com/in/aaditya-raj-sahay)
-[![Email](https://img.shields.io/badge/EMAIL-00ff6a?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0d0d0d)](mailto:sahay.aaditya.raj@gmail.com)
-[![GitHub](https://img.shields.io/badge/FOLLOW-00ff6a?style=for-the-badge&logo=github&logoColor=black&labelColor=0d0d0d)](https://github.com/sahay-aaditya-raj)
+[![Portfolio](https://img.shields.io/badge/Portfolio-18181b?style=flat-square&logo=vercel&logoColor=22c55e)](https://sahay-aaditya-raj.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=22c55e)](https://linkedin.com/in/aaditya-raj-sahay)
+[![Email](https://img.shields.io/badge/Email-18181b?style=flat-square&logo=gmail&logoColor=22c55e)](mailto:sahay.aaditya.raj@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=22c55e)](https://github.com/sahay-aaditya-raj)
 
 </div>
 
