@@ -74,7 +74,10 @@ defence. Workaholic by nature: once I start something, I don't stop until it shi
 **Security / SOC**
 
 ![Azure Sentinel](https://img.shields.io/badge/Azure_Sentinel-161B22?style=plastic&logo=microsoftazure&logoColor=BF40BF)
+![SentinelOne](https://img.shields.io/badge/SentinelOne-161B22?style=plastic&logo=microsoftazure&logoColor=BF40BF)
+![SIEM](https://img.shields.io/badge/SIEM-161B22?style=plastic&logo=microsoftazure&logoColor=BF40BF)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT&CK-161B22?style=plastic&logo=mitre&logoColor=BF40BF)
+![MITRE ATLAS](https://img.shields.io/badge/MITRE_ATLAS-161B22?style=plastic&logo=mitre&logoColor=BF40BF)
 ![KQL](https://img.shields.io/badge/KQL-161B22?style=plastic&logo=microsoft&logoColor=BF40BF)
 ![Linux](https://img.shields.io/badge/Linux-161B22?style=plastic&logo=linux&logoColor=BF40BF)
 
