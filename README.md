@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=900&color=00FF6A&center=true&vCenter=true&width=780&lines=sudo+access+granted+...;Software+Engineer+%7C+SOC+%2F+Security;Building+scalable+systems+that+don't+stop;IoT+%7C+Backend+%7C+Machine+Learning+%7C+Cyber+Defence" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=900&color=BF40BF&center=true&vCenter=true&width=780&lines=sudo+access+granted+...;Software+Engineer+%7C+SOC+%2F+Security;Building+scalable+systems+that+don't+stop;IoT+%7C+Backend+%7C+Machine+Learning+%7C+Cyber+Defence" alt="Typing SVG" />
 
 <br/>
 
@@ -46,42 +46,42 @@ defence. Workaholic by nature: once I start something, I don't stop until it shi
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-00ff6a?style=for-the-badge&logo=python&logoColor=black&labelColor=0d0d0d)
-![JavaScript](https://img.shields.io/badge/JavaScript-00ff6a?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0d0d0d)
-![TypeScript](https://img.shields.io/badge/TypeScript-00ff6a?style=for-the-badge&logo=typescript&logoColor=black&labelColor=0d0d0d)
-![C++](https://img.shields.io/badge/C%2FC%2B%2B-00ff6a?style=for-the-badge&logo=cplusplus&logoColor=black&labelColor=0d0d0d)
-![SQL](https://img.shields.io/badge/SQL-00ff6a?style=for-the-badge&logo=postgresql&logoColor=black&labelColor=0d0d0d)
+![Python](https://img.shields.io/badge/Python-161B22?style=plastic&logo=python&logoColor=BF40BF)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=plastic&logo=javascript&logoColor=BF40BF)
+![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=plastic&logo=typescript&logoColor=BF40BF)
+![C++](https://img.shields.io/badge/C++-161B22?style=plastic&logo=cplusplus&logoColor=BF40BF)
+![SQL](https://img.shields.io/badge/SQL-161B22?style=plastic&logo=postgresql&logoColor=BF40BF)
 
 **Frameworks & Tools**
 
-![React](https://img.shields.io/badge/React-00ff6a?style=for-the-badge&logo=react&logoColor=black&labelColor=0d0d0d)
-![Next.js](https://img.shields.io/badge/Next.js-00ff6a?style=for-the-badge&logo=nextdotjs&logoColor=black&labelColor=0d0d0d)
-![Node.js](https://img.shields.io/badge/Node.js-00ff6a?style=for-the-badge&logo=nodedotjs&logoColor=black&labelColor=0d0d0d)
-![Django](https://img.shields.io/badge/Django-00ff6a?style=for-the-badge&logo=django&logoColor=black&labelColor=0d0d0d)
-![Flask](https://img.shields.io/badge/Flask-00ff6a?style=for-the-badge&logo=flask&logoColor=black&labelColor=0d0d0d)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-00ff6a?style=for-the-badge&logo=tailwindcss&logoColor=black&labelColor=0d0d0d)
-![MongoDB](https://img.shields.io/badge/MongoDB-00ff6a?style=for-the-badge&logo=mongodb&logoColor=black&labelColor=0d0d0d)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-00ff6a?style=for-the-badge&logo=postgresql&logoColor=black&labelColor=0d0d0d)
-![Docker](https://img.shields.io/badge/Docker-00ff6a?style=for-the-badge&logo=docker&logoColor=black&labelColor=0d0d0d)
+![React](https://img.shields.io/badge/React-161B22?style=plastic&logo=react&logoColor=BF40BF)
+![Next.js](https://img.shields.io/badge/Next.js-161B22?style=plastic&logo=nextdotjs&logoColor=BF40BF)
+![Node.js](https://img.shields.io/badge/Node.js-161B22?style=plastic&logo=nodedotjs&logoColor=BF40BF)
+![Django](https://img.shields.io/badge/Django-161B22?style=plastic&logo=django&logoColor=BF40BF)
+![Flask](https://img.shields.io/badge/Flask-161B22?style=plastic&logo=flask&logoColor=BF40BF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=plastic&logo=tailwindcss&logoColor=BF40BF)
+![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=plastic&logo=mongodb&logoColor=BF40BF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=plastic&logo=postgresql&logoColor=BF40BF)
+![Docker](https://img.shields.io/badge/Docker-161B22?style=plastic&logo=docker&logoColor=BF40BF)
 
 **Data / ML**
 
-![NumPy](https://img.shields.io/badge/NumPy-00ff6a?style=for-the-badge&logo=numpy&logoColor=black&labelColor=0d0d0d)
-![Pandas](https://img.shields.io/badge/Pandas-00ff6a?style=for-the-badge&logo=pandas&logoColor=black&labelColor=0d0d0d)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-00ff6a?style=for-the-badge&logo=tensorflow&logoColor=black&labelColor=0d0d0d)
-![OpenCV](https://img.shields.io/badge/OpenCV-00ff6a?style=for-the-badge&logo=opencv&logoColor=black&labelColor=0d0d0d)
+![NumPy](https://img.shields.io/badge/NumPy-161B22?style=plastic&logo=numpy&logoColor=BF40BF)
+![Pandas](https://img.shields.io/badge/Pandas-161B22?style=plastic&logo=pandas&logoColor=BF40BF)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-161B22?style=plastic&logo=tensorflow&logoColor=BF40BF)
+![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=plastic&logo=opencv&logoColor=BF40BF)
 
 **Security / SOC**
 
-![Azure Sentinel](https://img.shields.io/badge/Azure_Sentinel_(SIEM)-00ff6a?style=for-the-badge&logo=microsoftazure&logoColor=black&labelColor=0d0d0d)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-00ff6a?style=for-the-badge&logo=mitre&logoColor=black&labelColor=0d0d0d)
-![KQL](https://img.shields.io/badge/KQL-00ff6a?style=for-the-badge&logo=microsoft&logoColor=black&labelColor=0d0d0d)
-![Linux](https://img.shields.io/badge/Linux-00ff6a?style=for-the-badge&logo=linux&logoColor=black&labelColor=0d0d0d)
+![Azure Sentinel](https://img.shields.io/badge/Azure_Sentinel-161B22?style=plastic&logo=microsoftazure&logoColor=BF40BF)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT&CK-161B22?style=plastic&logo=mitre&logoColor=BF40BF)
+![KQL](https://img.shields.io/badge/KQL-161B22?style=plastic&logo=microsoft&logoColor=BF40BF)
+![Linux](https://img.shields.io/badge/Linux-161B22?style=plastic&logo=linux&logoColor=BF40BF)
 
 **Hardware**
 
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-00ff6a?style=for-the-badge&logo=raspberrypi&logoColor=black&labelColor=0d0d0d)
-![ESP32](https://img.shields.io/badge/ESP32-00ff6a?style=for-the-badge&logo=espressif&logoColor=black&labelColor=0d0d0d)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-161B22?style=plastic&logo=raspberrypi&logoColor=BF40BF)
+![ESP32](https://img.shields.io/badge/ESP32-161B22?style=plastic&logo=espressif&logoColor=BF40BF)
 
 </div>
 
@@ -91,12 +91,12 @@ defence. Workaholic by nature: once I start something, I don't stop until it shi
 
 <div align="center">
 
-<!-- <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahay-aaditya-raj&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00FF6A&text_color=BAFFC9&icon_color=00FF6A&border_color=00FF6A" alt="GitHub Stats"/> -->
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=sahay-aaditya-raj&hide_border=true&background=0D1117&stroke=00FF6A&ring=00FF6A&fire=00FF6A&currStreakLabel=00FF6A&sideLabels=BAFFC9&currStreakNum=BAFFC9&sideNums=BAFFC9&dates=0A7A34" alt="GitHub Streak"/>
+<!-- <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahay-aaditya-raj&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=BF40BF&text_color=BAFFC9&icon_color=BF40BF&border_color=BF40BF" alt="GitHub Stats"/> -->
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=sahay-aaditya-raj&hide_border=true&background=0D1117&stroke=BF40BF&ring=BF40BF&fire=BF40BF&currStreakLabel=BF40BF&sideLabels=BAFFC9&currStreakNum=BAFFC9&sideNums=BAFFC9&dates=0A7A34" alt="GitHub Streak"/>
 
-<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahay-aaditya-raj&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF6A&text_color=BAFFC9&langs_count=8" alt="Top Languages" width="45%"/> -->
+<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahay-aaditya-raj&layout=compact&hide_border=true&bg_color=0D1117&title_color=BF40BF&text_color=BAFFC9&langs_count=8" alt="Top Languages" width="45%"/> -->
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sahay-aaditya-raj&bg_color=0D1117&color=00FF6A&line=00FF6A&point=BAFFC9&hide_border=true" alt="Activity Graph" width="90%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sahay-aaditya-raj&bg_color=0D1117&color=BF40BF&line=BF40BF&point=BAFFC9&hide_border=true" alt="Activity Graph" width="90%"/>
 
 </div>
 
@@ -156,10 +156,10 @@ defence. Workaholic by nature: once I start something, I don't stop until it shi
 
 ## `$ grep -i "certified" ./awards.txt`
 
-![SC-200](https://img.shields.io/badge/SC--200_Security_Ops_Analyst-Microsoft/Coursera-00ff6a?style=flat-square&labelColor=0d0d0d)
-![1st Place](https://img.shields.io/badge/1st_Place-SQLi_Detection_w%2F_ML-00ff6a?style=flat-square&labelColor=0d0d0d)
-![Best Project](https://img.shields.io/badge/Best_Project-Environmental_Theme,_RVCE-00ff6a?style=flat-square&labelColor=0d0d0d)
-![Excellence](https://img.shields.io/badge/Certificate_of_Excellence-Abnormal_Behaviour_Detection-00ff6a?style=flat-square&labelColor=0d0d0d)
+![SC-200](https://img.shields.io/badge/SC--200_Security_Ops_Analyst-Microsoft/Coursera-BF40BF?style=flat-square&labelColor=0d0d0d)
+![1st Place](https://img.shields.io/badge/1st_Place-SQLi_Detection_w%2F_ML-BF40BF?style=flat-square&labelColor=0d0d0d)
+![Best Project](https://img.shields.io/badge/Best_Project-Environmental_Theme,_RVCE-BF40BF?style=flat-square&labelColor=0d0d0d)
+![Excellence](https://img.shields.io/badge/Certificate_of_Excellence-Abnormal_Behaviour_Detection-BF40BF?style=flat-square&labelColor=0d0d0d)
 
 <br/>
 
@@ -171,7 +171,7 @@ defence. Workaholic by nature: once I start something, I don't stop until it shi
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=sahay-aaditya-raj&label=PROFILE+VIEWS&color=00ff6a&style=for-the-badge&labelColor=0d0d0d" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=sahay-aaditya-raj&label=PROFILE+VIEWS&color=BF40BF&style=for-the-badge&labelColor=0d0d0d" alt="Profile views"/>
 
 <br/><br/>
 
