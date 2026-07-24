@@ -1,8 +1,8 @@
 <svg width="900" height="430" viewBox="0 0 900 430" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#020402"/>
-      <stop offset="100%" stop-color="#0a1a0d"/>
+      <stop offset="0%" stop-color="#120814"/>
+      <stop offset="100%" stop-color="#24102A"/>
     </linearGradient>
     <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="1.6" result="blur"/>
@@ -12,20 +12,20 @@
       </feMerge>
     </filter>
     <style>
-      .code { font-family: 'Courier New', Consolas, monospace; fill: #00ff6a; }
-      .dim  { font-family: 'Courier New', Consolas, monospace; fill: #0a7a34; }
-      .bright { font-family: 'Courier New', Consolas, monospace; fill: #baffc9; font-weight: bold; }
+      .code { font-family: 'Courier New', Consolas, monospace; fill: #BF40BF; }
+      .dim  { font-family: 'Courier New', Consolas, monospace; fill: #8E2F8E; }
+      .bright { font-family: 'Courier New', Consolas, monospace; fill: #F2D8F2; font-weight: bold; }
     </style>
   </defs>
 
   <rect width="900" height="430" fill="url(#bg)"/>
-  <rect x="6" y="6" width="888" height="418" fill="none" stroke="#00ff6a" stroke-opacity="0.35" stroke-width="1.5" rx="10"/>
+  <rect x="6" y="6" width="888" height="418" fill="none" stroke="#BF40BF" stroke-opacity="0.35" stroke-width="1.5" rx="10"/>
 
   <!-- terminal title bar -->
-  <rect x="6" y="6" width="888" height="30" fill="#00ff6a" fill-opacity="0.08" rx="10"/>
+  <rect x="6" y="6" width="888" height="30" fill="#BF40BF" fill-opacity="0.08" rx="10"/>
   <circle cx="26" cy="21" r="5" fill="#ff5f56"/>
   <circle cx="44" cy="21" r="5" fill="#ffbd2e"/>
-  <circle cx="62" cy="21" r="5" fill="#27c93f"/>
+  <circle cx="62" cy="21" r="5" fill="#A84AA8"/>
   <text x="450" y="26" text-anchor="middle" class="dim" font-size="13">root@aaditya-raj: ~/portfolio</text>
 
   <!-- ASCII figure: coder at terminal -->
