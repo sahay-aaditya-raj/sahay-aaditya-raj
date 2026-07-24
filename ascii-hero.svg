@@ -1,0 +1,67 @@
+<svg width="900" height="430" viewBox="0 0 900 430" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#020402"/>
+      <stop offset="100%" stop-color="#0a1a0d"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .code { font-family: 'Courier New', Consolas, monospace; fill: #00ff6a; }
+      .dim  { font-family: 'Courier New', Consolas, monospace; fill: #0a7a34; }
+      .bright { font-family: 'Courier New', Consolas, monospace; fill: #baffc9; font-weight: bold; }
+    </style>
+  </defs>
+
+  <rect width="900" height="430" fill="url(#bg)"/>
+  <rect x="6" y="6" width="888" height="418" fill="none" stroke="#00ff6a" stroke-opacity="0.35" stroke-width="1.5" rx="10"/>
+
+  <!-- terminal title bar -->
+  <rect x="6" y="6" width="888" height="30" fill="#00ff6a" fill-opacity="0.08" rx="10"/>
+  <circle cx="26" cy="21" r="5" fill="#ff5f56"/>
+  <circle cx="44" cy="21" r="5" fill="#ffbd2e"/>
+  <circle cx="62" cy="21" r="5" fill="#27c93f"/>
+  <text x="450" y="26" text-anchor="middle" class="dim" font-size="13">root@aaditya-raj: ~/portfolio</text>
+
+  <!-- ASCII figure: coder at terminal -->
+  <g filter="url(#glow)" font-size="13" class="code">
+    <text x="60" y="70">      _____________________________</text>
+    <text x="60" y="86">     /                             \</text>
+    <text x="60" y="102">    |   ┌───────────────────┐       |</text>
+    <text x="60" y="118">    |   │ &gt; whoami            │       |</text>
+    <text x="60" y="134">    |   │ aaditya_raj         │       |</text>
+    <text x="60" y="150">    |   │ &gt; role               │       |</text>
+    <text x="60" y="166">    |   │ software.engineer   │       |</text>
+    <text x="60" y="182">    |   │ &gt; focus              │       |</text>
+    <text x="60" y="198">    |   │ security | backend   │       |</text>
+    <text x="60" y="214">    |   │ iot | ml             │       |</text>
+    <text x="60" y="230">    |   │ &gt; status_             │       |</text>
+    <text x="60" y="246">    |   └───────────────────┘       |</text>
+    <text x="60" y="262">     \_____________________________/</text>
+    <text x="60" y="278">              [||||||||||]</text>
+    <text x="60" y="294">             /            \</text>
+    <text x="60" y="310">            |   (o)  (o)   |</text>
+    <text x="60" y="326">            |     ..       |</text>
+    <text x="60" y="342">             \____\/____/</text>
+    <text x="60" y="358">          /|    ______    |\</text>
+    <text x="60" y="374">         / |   / HOOD  \   | \</text>
+    <text x="60" y="390">        /__|  /________\  |__\</text>
+  </g>
+
+  <text x="480" y="120" class="bright" font-size="30">AADITYA RAJ</text>
+  <text x="480" y="150" class="code" font-size="16">&gt; Software Engineer // Security + Systems</text>
+  <text x="480" y="180" class="dim" font-size="14">------------------------------------------</text>
+  <text x="480" y="210" class="code" font-size="14">[SOC] Threat detection &amp; SIEM engineering</text>
+  <text x="480" y="234" class="code" font-size="14">[IoT] Embedded + computer vision pipelines</text>
+  <text x="480" y="258" class="code" font-size="14">[WEB] Full-stack products, 400+ concurrent users</text>
+  <text x="480" y="282" class="code" font-size="14">[ML ] Detection systems &amp; model optimization</text>
+  <text x="480" y="320" class="dim" font-size="14">------------------------------------------</text>
+  <text x="480" y="350" class="bright" font-size="15">$ status --current</text>
+  <text x="480" y="374" class="code" font-size="14">President @ Coding Club RVCE</text>
+  <text x="480" y="396" class="code" font-size="14">building things that don't stop until done_</text>
+</svg>
