@@ -90,10 +90,10 @@ defence. Workaholic by nature: once I start something, I don't stop until it shi
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sahay-aaditya-raj&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00FF6A&text_color=BAFFC9&icon_color=00FF6A&border_color=00FF6A" alt="GitHub Stats"/>
+<!-- <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahay-aaditya-raj&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00FF6A&text_color=BAFFC9&icon_color=00FF6A&border_color=00FF6A" alt="GitHub Stats"/> -->
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=sahay-aaditya-raj&hide_border=true&background=0D1117&stroke=00FF6A&ring=00FF6A&fire=00FF6A&currStreakLabel=00FF6A&sideLabels=BAFFC9&currStreakNum=BAFFC9&sideNums=BAFFC9&dates=0A7A34" alt="GitHub Streak"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahay-aaditya-raj&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF6A&text_color=BAFFC9&langs_count=8" alt="Top Languages" width="45%"/>
+<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahay-aaditya-raj&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF6A&text_color=BAFFC9&langs_count=8" alt="Top Languages" width="45%"/> -->
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=sahay-aaditya-raj&bg_color=0D1117&color=00FF6A&line=00FF6A&point=BAFFC9&hide_border=true" alt="Activity Graph" width="90%"/>
 
